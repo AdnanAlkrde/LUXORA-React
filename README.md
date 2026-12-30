@@ -10,12 +10,11 @@ A responsive e-commerce storefront built with **React** and **Vite**. LUXORA inc
 
 ### Home page
 
-![LUXORA home page](docs/screenshots/homepage.png)
+![LUXORA home page](docs/homepage.png)
 
 ### Store and footer
 
-![LUXORA store footer](docs/screenshots/store-footer.png)
-
+![LUXORA store footer](docs/store-footer.png)
 ## Features
 
 - Responsive storefront layout
